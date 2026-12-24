@@ -63,4 +63,4 @@ Debezium reads the PostgreSQL Write-Ahead Log (WAL) or MySQL binlog and streams 
 | Primary DB overhead | Polling queries + row updates | Minimal query load, WAL retention risk |
 | Best fit | Low to medium throughput (< 500 events/s) | High throughput or strict low-latency event streams |
 
-For diagnosing PostgreSQL autovacuum lag, WAL bloat, and query plan regressions on high-churn outbox tables, see the [SQL Performance Tuning Playbook](https://devrimozcay.gumroad.com/l/dbglfz?utm_source=github&utm_medium=readme&utm_campaign=distributed-systems-patterns).
+For diagnosing PostgreSQL autovacuum lag, WAL bloat, and query plan regressions on high-churn outbox tables, see the [SQL Performance Tuning Playbook](https://store.prodrescueai.com/l/dbglfz?utm_source=github&utm_medium=readme&utm_campaign=distributed-systems-patterns).

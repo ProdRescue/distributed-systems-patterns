@@ -62,11 +62,13 @@ The test runner compiles all four implementations and executes 18 deterministic 
 
 This repository covers the core patterns, failure-mode tables, and reference implementations. If you want deeper failure-mode drills, incident runbooks, and database/cache debugging guides from ProdRescue:
 
-- **[Reliability and Failure Modes for System Design Interviews](https://devrimozcay.gumroad.com/l/reliability-failure-modes?utm_source=github&utm_medium=readme&utm_campaign=distributed-systems-patterns):** Full failure-mode simulations, hands-on labs, and Staff-level interview drills covering timeouts, retries, load shedding, and partial failures.
-- **[Production Incident Bundle for Backend Engineers](https://devrimozcay.gumroad.com/l/epxiu?utm_source=github&utm_medium=readme&utm_campaign=distributed-systems-patterns):** Complete production incident system covering triage, outage runbooks, failure labs, and backend reliability playbooks.
-- **[PostgreSQL Production Debugging: Find Why Your API Times Out While the Database Is Online](https://devrimozcay.gumroad.com/l/pwjrlt?utm_source=github&utm_medium=readme&utm_campaign=distributed-systems-patterns):** Diagnosing lock queues, connection pool starvation, and autovacuum stalls behind high-contention tables.
-- **[SQL Performance Tuning Playbook: Fix Slow PostgreSQL and MySQL Queries When the Plan Changes](https://devrimozcay.gumroad.com/l/dbglfz?utm_source=github&utm_medium=readme&utm_campaign=distributed-systems-patterns):** Fixing query plan regressions, index bloat, and latency spikes on relational workloads.
-- **[Redis Production Debugging Field Guide: When Redis Looks Fine and the Database Is on Fire](https://devrimozcay.gumroad.com/l/hrqvq?utm_source=github&utm_medium=readme&utm_campaign=distributed-systems-patterns):** Handling cache stampedes, hot keys, eviction cascades, and failover edge cases.
+- **[Reliability and Failure Modes for System Design Interviews](https://store.prodrescueai.com/l/reliability-failure-modes?utm_source=github&utm_medium=readme&utm_campaign=distributed-systems-patterns):** Full failure-mode simulations, hands-on labs, and Staff-level interview drills covering timeouts, retries, load shedding, and partial failures.
+- **[Production Engineering Operating System](https://store.prodrescueai.com/l/epxiu?utm_source=github&utm_medium=readme&utm_campaign=distributed-systems-patterns):** Complete production incident system covering triage, outage runbooks, failure labs, and backend reliability playbooks.
+- **[PostgreSQL Production Debugging: Find Why Your API Times Out While the Database Is Online](https://store.prodrescueai.com/l/pwjrlt?utm_source=github&utm_medium=readme&utm_campaign=distributed-systems-patterns):** Diagnosing lock queues, connection pool starvation, and autovacuum stalls behind high-contention tables.
+- **[SQL Performance Tuning Playbook: Fix Slow PostgreSQL and MySQL Queries When the Plan Changes](https://store.prodrescueai.com/l/dbglfz?utm_source=github&utm_medium=readme&utm_campaign=distributed-systems-patterns):** Fixing query plan regressions, index bloat, and latency spikes on relational workloads.
+- **[Redis Production Debugging Field Guide: When Redis Looks Fine and the Database Is on Fire](https://store.prodrescueai.com/l/hrqvq?utm_source=github&utm_medium=readme&utm_campaign=distributed-systems-patterns):** Handling cache stampedes, hot keys, eviction cascades, and failover edge cases.
+
+For on-call triage, see the [ProdRescue incident response playbooks](https://www.prodrescueai.com/incident-response-playbooks), or browse the full catalog on the [ProdRescue playbooks and resources page](https://www.prodrescueai.com/resources).
 
 ### Writing and Articles
 

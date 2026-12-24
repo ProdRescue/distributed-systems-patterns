@@ -70,4 +70,4 @@ If `UPDATE` affects 0 rows, another worker already modified the record. This pus
 
 See [`FencedStorage.java`](../code/src/main/java/dev/prodrescue/patterns/FencedStorage.java) and its tests in [`PatternsTest.java`](../code/src/test/java/dev/prodrescue/patterns/PatternsTest.java). It demonstrates a monotonic `LockService` issuing increasing fencing tokens and `FencedStorage` rejecting stale writes after a simulated GC pause while preserving per-key isolation.
 
-For Redis production failure modes including failover split-brain, hot keys, and eviction surprises, see the [Redis Production Debugging Field Guide](https://devrimozcay.gumroad.com/l/hrqvq?utm_source=github&utm_medium=readme&utm_campaign=distributed-systems-patterns).
+For Redis production failure modes including failover split-brain, hot keys, and eviction surprises, see the [Redis Production Debugging Field Guide](https://store.prodrescueai.com/l/hrqvq?utm_source=github&utm_medium=readme&utm_campaign=distributed-systems-patterns).

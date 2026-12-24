@@ -53,4 +53,4 @@ stateDiagram-v2
 
 See [`CircuitBreaker.java`](../code/src/main/java/dev/prodrescue/patterns/CircuitBreaker.java) and its tests in [`PatternsTest.java`](../code/src/test/java/dev/prodrescue/patterns/PatternsTest.java). It implements the `CLOSED -> OPEN -> HALF_OPEN -> CLOSED` state machine with deterministic clock injection, cooldown enforcement, immediate reopen on probe failure, and bounded concurrent `HALF_OPEN` probes.
 
-For full system design failure-mode drills and interview follow-up questions on timeouts, retries, and load shedding, see [Reliability and Failure Modes for System Design Interviews](https://devrimozcay.gumroad.com/l/reliability-failure-modes?utm_source=github&utm_medium=readme&utm_campaign=distributed-systems-patterns).
+For full system design failure-mode drills and interview follow-up questions on timeouts, retries, and load shedding, see [Reliability and Failure Modes for System Design Interviews](https://store.prodrescueai.com/l/reliability-failure-modes?utm_source=github&utm_medium=readme&utm_campaign=distributed-systems-patterns).

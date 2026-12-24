@@ -81,4 +81,4 @@ If `INSERT` affects 0 rows, the caller reads the existing row and branches on `p
 
 See [`IdempotencyStore.java`](../code/src/main/java/dev/prodrescue/patterns/IdempotencyStore.java) and its tests in [`PatternsTest.java`](../code/src/test/java/dev/prodrescue/patterns/PatternsTest.java). It demonstrates atomic in-flight reservation, completed response replay, payload hash mismatch rejection, failure cleanup, and TTL expiration.
 
-For deeper database lock and PostgreSQL debugging patterns around high-contention idempotency tables, see [PostgreSQL Production Debugging](https://devrimozcay.gumroad.com/l/pwjrlt?utm_source=github&utm_medium=readme&utm_campaign=distributed-systems-patterns).
+For deeper database lock and PostgreSQL debugging patterns around high-contention idempotency tables, see [PostgreSQL Production Debugging](https://store.prodrescueai.com/l/pwjrlt?utm_source=github&utm_medium=readme&utm_campaign=distributed-systems-patterns).
